@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Findecor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Plan: one simple page in the Findecor UI style. Warm white, near-black text, black buttons, orange accent; plain stacked sections like the reference site. */
+:root{color-scheme:light;--bg:#fffef8;--card:#ffffff;--ink:#1a1a1a;--muted:#5f5f5f;--line:#e7e5dc;--accent:#e2470a;--soft:#f6f5ee;--sans:"Inter","Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--sans)}
+h1,h2,h3{margin:0;font-weight:600;line-height:1.2;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:1.6rem;margin-bottom:14px}h3{font-size:1.05rem;margin-bottom:4px}
+p{margin:0}.wrap{max-width:960px;margin:0 auto;padding:0 24px}
+section{padding:40px 0;border-top:1px solid var(--line)}
+.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+.card ul{margin:6px 0 0;padding-left:18px;color:var(--muted)}.card li{margin:3px 0}
+.btn{display:inline-block;font:500 .95rem var(--sans);padding:10px 16px;border-radius:8px;border:1px solid var(--ink);background:var(--ink);color:#fff;text-decoration:none;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink);border-color:#cfcdc2}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media (max-width:760px){.grid,.two{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:20px;min-height:60px;flex-wrap:wrap}
+.logo{display:block;color:var(--ink);margin-right:auto}.logo svg{display:block;height:30px;width:auto}.logo svg path{fill:currentColor!important}
+.nav nav{display:flex;gap:18px;flex-wrap:wrap}.nav nav a{text-decoration:none;color:var(--ink);font-size:.93rem}.nav nav a:hover{color:var(--accent)}
+@media (max-width:760px){.nav nav{display:none}}
+</style>
+<header><div class="wrap nav">
+  <a class="logo" href="#top" aria-label="Findecor home"><svg role="img" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1318.6079 300"><g><g><path d="M146.5655,0C74.7095,0,14.6654,50.5296,0,117.9916h46.1994c8.3189,0,15.0628,6.7438,15.0628,15.0628v44.3515c0,8.3189-6.7438,15.0628-15.0628,15.0628H2.6736c.4967,1.6856,1.0182,3.3605,1.572,5.0209h54.5062c4.1595,0,7.5314-3.3719,7.5314-7.5314v-22.0712c0-6.9902,5.6666-12.6569,12.6568-12.6569h0c6.9902,0,12.6569,5.6667,12.6569,12.6569v66.1089c0,6.9902-5.6667,12.6569-12.6569,12.6569h0c-6.9902,0-12.6569-5.6667-12.6569-12.6569v.3138H22.4903c26.9944,39.6494,72.4918,65.6904,124.0751,65.6904,82.8427,0,150.0001-67.1573,150.0001-150S229.4082,0,146.5655,0ZM149.1679,108.7866h-23.0522v119.8745h5.6485c4.1595,0,7.5314,3.3719,7.5314,7.5314v10.4603h-33.4728v-10.4603c0-4.1595,3.3719-7.5314,7.5314-7.5314h5.6485v-119.8745h-23.7844c-5.1921,0-8.8269-5.1301-7.1054-10.0285l14.5579-41.4226c1.06-3.016,3.9085-5.0342,7.1054-5.0342h24.8338c3.1968,0,6.0454,2.0182,7.1054,5.0342l14.5578,41.4226c1.7216,4.8984-1.9132,10.0285-7.1053,10.0285Z" style="fill:#545454;"/><path d="M438.1695,51.7593v17.6121h-60.9787v32.2345h53.5016v16.781h-53.5016v51.6744h-20.9356V51.7593h81.9143Z" style="fill:#545454;"/><path d="M493.9943,51.7593v118.3021h-20.9356V51.7593h20.9356Z" style="fill:#545454;"/><path d="M633.0656,51.7593v118.3021h-21.4339l-55.1633-87.0651v87.0651h-19.6062V51.7593h21.7667l54.4986,87.2315V51.7593h19.9381Z" style="fill:#545454;"/><path d="M675.2669,51.7593h45.0274c8.1961,0,15.3956.8596,21.6003,2.576,6.202,1.7183,11.9057,4.9011,17.1139,9.5531,11.6308,10.4136,17.4457,25.4221,17.4457,45.0283,0,20.9356-5.5401,36.9435-16.6156,48.0181-4.8754,4.8763-10.1635,8.2825-15.8672,10.2187-5.7065,1.9398-13.2093,2.9079-22.5142,2.9079h-46.1904V51.7593ZM695.8697,69.3714v83.2442h24.4246c12.9602,0,22.0986-3.7648,27.4153-11.2989,5.3176-7.5314,7.9754-17.9992,7.9754-31.4034,0-12.7368-2.9907-22.6796-8.972-29.8249-5.9813-7.1443-15.2319-10.717-27.7481-10.717h-23.0952Z" style="fill:#545454;"/><path d="M898.4089,51.7593v17.4467h-64.6346v31.4025h59.9817v16.782h-59.9817v34.8924h65.6311v17.7785h-86.234V51.7593h85.2374Z" style="fill:#545454;"/><path d="M1037.4783,125.034c-1.1087,14.5121-6.2875,26.1144-15.5353,34.8087-9.2506,8.6971-21.2418,13.0429-35.9726,13.0429-16.7268,0-30.131-5.6485-40.209-16.9474-10.0808-11.298-15.1198-26.3065-15.1198-45.0274,0-11.2989,2.1596-21.5718,6.4796-30.8224,4.3201-9.2469,10.7997-16.724,19.4398-22.4305,8.6401-5.7037,18.7761-8.5565,30.4069-8.5565,12.5161,0,23.4271,3.4632,32.7319,10.3841,9.3048,6.9237,14.8973,16.9217,16.782,29.9913h-20.6037c-1.4406-7.0883-4.7632-12.654-9.9686-16.6992-5.2082-4.0415-11.6308-6.0641-19.2743-6.0641-7.866,0-14.5387,2.2166-20.0218,6.646-5.4831,4.4313-9.3618,9.8859-11.6308,16.3664-2.2717,6.4796-3.4062,13.5412-3.4062,21.1848,0,5.7607.6647,11.1895,1.9941,16.2828,1.3294,5.096,3.3235,9.7774,5.9813,14.0404,2.6588,4.2649,6.2857,7.6711,10.8834,10.2177,4.595,2.5494,9.941,3.8218,16.0336,3.8218,17.6131,0,27.6911-10.078,30.2404-30.2395h20.7692Z" style="fill:#545454;"/><path d="M1125.2053,48.935c16.725,0,30.3232,5.7322,40.791,17.1966,10.4678,11.4653,15.7017,26.3929,15.7017,44.7792s-5.2624,33.3139-15.7845,44.7783c-10.5248,11.4644-24.2039,17.1966-41.0401,17.1966-16.9474,0-30.656-5.7037-41.1229-17.1139-10.4678-11.4074-15.7017-26.3608-15.7017-44.861,0-17.945,5.1217-32.7586,15.3689-44.4464,10.2444-11.686,24.1754-17.5294,41.7876-17.5294ZM1124.8734,66.3808c-10.8576,0-19.552,4.0167-26.0868,12.0463-6.5366,8.0324-9.8031,18.7494-9.8031,32.1509,0,13.7361,3.2407,24.648,9.7204,32.7328,6.4806,8.0867,15.3119,12.1291,26.5014,12.1291,10.7436,0,19.3571-4.0709,25.8376-12.2128,6.4796-8.1409,9.7195-18.9673,9.7195-32.4828s-3.2398-24.2848-9.7195-32.3173c-6.4806-8.0297-15.2034-12.0463-26.1695-12.0463Z" style="fill:#545454;"/><path d="M1218.4172,51.7593h55.9935c11.7402,0,21.3227,2.633,28.7447,7.8927,7.4201,5.2624,11.1325,13.5982,11.1325,25.0065,0,7.0901-1.7183,13.1542-5.1502,18.1932-3.4347,5.0418-8.2531,8.6686-14.456,10.8834,2.8794.6647,5.3718,1.6613,7.4771,2.9907,2.1026,1.3294,3.739,2.77,4.902,4.3201,1.163,1.5528,2.1311,3.546,2.907,5.9813.7741,2.4381,1.3009,4.5692,1.5785,6.3969.2758,1.8277.525,4.2373.7484,7.228.1085.7759.2491,2.2717.4146,4.4865.1664,2.2166.2758,3.6839.3328,4.4028.0542.7217.1664,1.9683.3319,3.7381.1664,1.7734.3043,3.0201.4155,3.739.1094.7217.3034,1.7734.582,3.1571.2749,1.3864.524,2.4372.7474,3.1562.2206.7226.4983,1.5528.8311,2.4924.3319.9423.7189,1.7449,1.163,2.4096.4413.6647.9396,1.2751,1.4949,1.8277h-22.2641c-.3328-.4413-.639-.9681-.9138-1.5785-.2786-.6077-.5277-1.2724-.7484-1.9941-.2234-.7189-.3889-1.3836-.4983-1.9932-.1112-.6077-.2491-1.4388-.4155-2.4924-.1655-1.0517-.2776-1.9113-.3319-2.576-.057-.6647-.1407-1.6613-.2491-2.9907-.1122-1.3294-.1949-2.326-.2491-2.9907-.057-.6647-.1407-1.8277-.2491-3.489-.1122-1.6613-.1664-2.8252-.1664-3.489-.5553-9.6376-2.5751-16.2552-6.065-19.8563-3.489-3.5974-10.1093-5.3994-19.8554-5.3994h-27.5817v48.8492h-20.6028V51.7593ZM1239.02,68.7077v37.052h27.4153c3.9882,0,7.3659-.2206,10.1359-.6647,2.7673-.4413,5.5658-1.2457,8.391-2.4087,2.8243-1.1639,4.9848-3.0743,6.4796-5.7331,1.4958-2.6579,2.2432-6.0356,2.2432-10.135,0-3.7648-.6647-6.8952-1.9941-9.3876-1.3294-2.4924-3.2398-4.3458-5.7322-5.5667-2.4924-1.2172-5.0418-2.0483-7.6426-2.4924-2.6045-.4413-5.678-.6638-9.2221-.6638h-30.074Z" style="fill:#545454;"/><path d="M549.9607,221.5477v27.9255h-3.6866v-27.9255h3.6866Z" style="fill:#545454;"/><path d="M564.1583,221.5477h4.0397l14.7474,22.6695v-22.6695h3.5689v27.9255h-4.1573l-14.6693-22.3956v22.3956h-3.5294v-27.9255Z" style="fill:#545454;"/><path d="M620.4405,229.7447h-3.5689c-.3926-3.7905-2.7066-5.6871-6.943-5.6871-2.0134,0-3.5689.4064-4.6667,1.2163-1.0986.8109-1.6475,1.9481-1.6475,3.4117,0,.524.0781.981.2354,1.3726.1572.3926.4247.7392.8035,1.0398s.7392.5562,1.0793.7649c.3392.2096.8752.4183,1.608.627.7318.2096,1.3202.3604,1.7652.4514.444.0919,1.1372.2418,2.0787.4514,1.1501.2354,2.1044.4505,2.8629.6472.7576.1958,1.6604.5167,2.7066.9607,1.0453.445,1.8755.935,2.4905,1.471.6141.536,1.1501,1.2485,1.608,2.1375.4569.889.6858,1.8957.6858,3.0201,0,1.961-.5489,3.602-1.6466,4.9222-1.0986,1.3202-2.4326,2.2423-4.001,2.7645-1.5684.5231-3.3079.7851-5.2164.7851-3.5046,0-6.3086-.8302-8.413-2.4905-2.1053-1.6604-3.1571-4.1123-3.1571-7.3539h3.5689c.0781,2.3793.8761,4.1114,2.3922,5.1962,1.5169,1.0858,3.4908,1.6282,5.9225,1.6282,1.9086,0,3.5432-.399,4.9029-1.197,1.3597-.7971,2.0391-2.098,2.0391-3.9018,0-.8366-.183-1.55-.5489-2.1375-.3659-.5884-.9414-1.072-1.7256-1.4517-.7842-.3788-1.5684-.6868-2.3536-.9212-.7842-.2354-1.8176-.4965-3.0982-.7851-.183-.0257-.3135-.0515-.3926-.0781-2.8767-.6537-4.7586-1.1768-5.6476-1.5693-2.7195-1.1759-4.0792-3.2021-4.0792-6.0788,0-2.6671.9874-4.6602,2.9613-5.9813,1.9739-1.3202,4.3596-1.9803,7.1581-1.9803,3.0596,0,5.5042.7318,7.3346,2.1963,1.8295,1.4645,2.7976,3.6471,2.9024,6.5495Z" style="fill:#545454;"/><path d="M634.2851,221.5477h11.492c2.8491,0,5.1116.6472,6.7849,1.9417,1.6732,1.2935,2.5108,3.3272,2.5108,6.099,0,5.6219-3.1773,8.4324-9.531,8.4324h-7.57v11.4524h-3.6866v-27.9255ZM637.9717,224.7241v10.1984h7.0993c1.9867,0,3.5359-.3733,4.6474-1.1179,1.1115-.7456,1.6668-2.0722,1.6668-3.9817,0-1.0711-.1765-1.961-.5296-2.6671-.3521-.7051-.8688-1.2283-1.5491-1.5684-.6803-.3392-1.3855-.5691-2.1173-.6868-.7327-.1177-1.6089-.1765-2.6284-.1765h-6.589Z" style="fill:#545454;"/><path d="M671.4281,221.5477v27.9255h-3.6866v-27.9255h3.6866Z" style="fill:#545454;"/><path d="M685.782,221.5477h12.2762c6.2498,0,9.3747,2.576,9.3747,7.7263,0,1.6217-.4385,3.0532-1.3147,4.2952-.8761,1.2421-2.0327,2.0722-3.4706,2.4905.9414.2096,1.699.5093,2.2745.9019.5746.3926.9938.9414,1.2549,1.6475s.4321,1.3331.5102,1.8819c.0781.5498.1434,1.3607.1958,2.4317,0,.1048.0129.3604.0395.7649.0257.4064.0395.6803.0395.8237,0,.1443.0193.399.0588.7649.0386.3668.0717.6408.0975.8237s.0653.4312.1177.7456c.0524.3135.1177.5682.1967.7649.0781.1958.1692.4183.274.6665.1039.2482.2216.4707.353.6665.1305.1958.2749.3723.4312.5296h-4.2355c-.183-.2611-.3337-.5884-.4514-.981-.1177-.3916-.2023-.8559-.2547-1.3919-.0524-.536-.0919-.9672-.1177-1.2945-.0267-.3264-.0524-.8035-.0781-1.4314-.0267-.6279-.0395-.981-.0395-1.0591-.1315-2.3793-.6215-3.9615-1.471-4.7457-.8495-.7842-2.5292-1.1768-5.0399-1.1768h-7.3346v12.0804h-3.6866v-27.9255ZM689.4687,224.6855v9.7663h6.943c.8624,0,1.5877-.0257,2.1761-.0791.5884-.0515,1.2356-.1692,1.9417-.353.7061-.182,1.2751-.444,1.7063-.7842.4312-.3392.7906-.8237,1.0784-1.4507.2878-.6279.4312-1.3864.4312-2.2754,0-1.8828-.5682-3.1571-1.7054-3.8236-1.1382-.6675-2.6873-1.0003-4.6483-1.0003h-7.923Z" style="fill:#545454;"/><path d="M740.0251,221.5477v3.2159h-15.6493v8.7468h14.6297v3.0982h-14.6297v9.6487h15.8461v3.2159h-19.5327v-27.9255h19.3359Z" style="fill:#545454;"/><path d="M757.2042,245.1201v2.6671c0,.9938-.046,1.836-.137,2.5292-.0919.6923-.2813,1.3928-.5691,2.0989s-.7318,1.3-1.3331,1.7845c-.6022.4836-1.3726.8431-2.314,1.0784v-1.961c1.4121-.4707,2.1311-1.7523,2.1568-3.8438h-2.1568v-4.3532h4.3532Z" style="fill:#545454;"/><path d="M810.3495,229.7447h-3.5689c-.3926-3.7905-2.7066-5.6871-6.943-5.6871-2.0134,0-3.5689.4064-4.6667,1.2163-1.0986.8109-1.6475,1.9481-1.6475,3.4117,0,.524.0781.981.2354,1.3726.1572.3926.4247.7392.8035,1.0398s.7392.5562,1.0793.7649c.3392.2096.8752.4183,1.608.627.7318.2096,1.3202.3604,1.7652.4514.444.0919,1.1372.2418,2.0787.4514,1.1501.2354,2.1044.4505,2.8629.6472.7576.1958,1.6604.5167,2.7066.9607,1.0453.445,1.8755.935,2.4905,1.471.6141.536,1.1501,1.2485,1.608,2.1375.4569.889.6858,1.8957.6858,3.0201,0,1.961-.5489,3.602-1.6466,4.9222-1.0986,1.3202-2.4326,2.2423-4.001,2.7645-1.5684.5231-3.3079.7851-5.2164.7851-3.5046,0-6.3086-.8302-8.413-2.4905-2.1053-1.6604-3.1571-4.1123-3.1571-7.3539h3.5689c.0781,2.3793.8761,4.1114,2.3922,5.1962,1.5169,1.0858,3.4908,1.6282,5.9225,1.6282,1.9086,0,3.5432-.399,4.9029-1.197,1.3597-.7971,2.0391-2.098,2.0391-3.9018,0-.8366-.183-1.55-.5489-2.1375-.3659-.5884-.9414-1.072-1.7256-1.4517-.7842-.3788-1.5684-.6868-2.3536-.9212-.7842-.2354-1.8176-.4965-3.0982-.7851-.183-.0257-.3135-.0515-.3926-.0781-2.8767-.6537-4.7586-1.1768-5.6476-1.5693-2.7195-1.1759-4.0792-3.2021-4.0792-6.0788,0-2.6671.9874-4.6602,2.9613-5.9813,1.9739-1.3202,4.3596-1.9803,7.1581-1.9803,3.0596,0,5.5042.7318,7.3346,2.1963,1.8295,1.4645,2.7976,3.6471,2.9024,6.5495Z" style="fill:#545454;"/><path d="M843.3729,221.5477v3.2159h-15.6493v8.7468h14.6297v3.0982h-14.6297v9.6487h15.8461v3.2159h-19.5327v-27.9255h19.3359Z" style="fill:#545454;"/><path d="M867.769,221.5477l10.9036,27.9255h-4.1178l-3.0992-8.55h-11.7273l-3.1764,8.55h-3.922l10.9817-27.9255h4.1573ZM870.3579,237.9813l-4.7457-12.9041-4.8248,12.9041h9.5705Z" style="fill:#545454;"/><path d="M889.4971,221.5477h12.2762c6.2498,0,9.3747,2.576,9.3747,7.7263,0,1.6217-.4385,3.0532-1.3147,4.2952-.8761,1.2421-2.0327,2.0722-3.4706,2.4905.9414.2096,1.699.5093,2.2745.9019.5746.3926.9938.9414,1.2549,1.6475s.4321,1.3331.5102,1.8819c.0781.5498.1434,1.3607.1958,2.4317,0,.1048.0129.3604.0395.7649.0257.4064.0395.6803.0395.8237,0,.1443.0193.399.0588.7649.0386.3668.0717.6408.0975.8237s.0653.4312.1177.7456c.0524.3135.1177.5682.1967.7649.0781.1958.1692.4183.274.6665.1039.2482.2216.4707.353.6665.1305.1958.2749.3723.4312.5296h-4.2355c-.183-.2611-.3337-.5884-.4514-.981-.1177-.3916-.2023-.8559-.2547-1.3919s-.0919-.9672-.1177-1.2945c-.0267-.3264-.0524-.8035-.0781-1.4314-.0267-.6279-.0395-.981-.0395-1.0591-.1315-2.3793-.6215-3.9615-1.471-4.7457-.8495-.7842-2.5292-1.1768-5.0399-1.1768h-7.3346v12.0804h-3.6866v-27.9255ZM893.1837,224.6855v9.7663h6.943c.8624,0,1.5877-.0257,2.1761-.0791.5884-.0515,1.2356-.1692,1.9417-.353.7061-.182,1.2751-.444,1.7063-.7842.4312-.3392.7906-.8237,1.0784-1.4507.2878-.6279.4312-1.3864.4312-2.2754,0-1.8828-.5682-3.1571-1.7054-3.8236-1.1382-.6675-2.6873-1.0003-4.6483-1.0003h-7.923Z" style="fill:#545454;"/><path d="M948.0547,238.9227c-.3135,3.5303-1.5362,6.282-3.6673,8.2558-2.1311,1.9748-4.9351,2.9613-8.413,2.9613-3.9744,0-7.125-1.3138-9.4519-3.9413-2.3278-2.6284-3.4908-6.1772-3.4908-10.6489,0-4.1831,1.1703-7.6674,3.5101-10.4522,2.3398-2.7847,5.5759-4.1776,9.7075-4.1776,2.9548,0,5.5557.798,7.8054,2.3931,2.2487,1.5951,3.5037,3.8043,3.7648,6.6277h-3.6866c-.4183-1.8295-1.3331-3.261-2.7452-4.2943-1.4121-1.0324-3.1516-1.5491-5.2164-1.5491-3.112,0-5.4591,1.0977-7.0404,3.2941-1.5822,2.1973-2.3729,4.9029-2.3729,8.1189,0,3.557.8366,6.3546,2.5098,8.3937,1.6732,2.0391,3.9615,3.0596,6.8639,3.0596,2.3793,0,4.275-.6868,5.6871-2.0594s2.2616-3.3667,2.5494-5.9813h3.6866Z" style="fill:#545454;"/><path d="M982.8818,221.5477v27.9255h-3.6866v-13.0604h-14.7474v13.0604h-3.6866v-27.9255h3.6866v11.6483h14.7474v-11.6483h3.6866Z" style="fill:#545454;"/><path d="M1001.6294,245.1201v2.6671c0,.9938-.046,1.836-.137,2.5292-.0919.6923-.2813,1.3928-.5691,2.0989-.2878.7061-.7318,1.3-1.3331,1.7845-.6022.4836-1.3726.8431-2.314,1.0784v-1.961c1.4121-.4707,2.1311-1.7523,2.1568-3.8438h-2.1568v-4.3532h4.3532Z" style="fill:#545454;"/><path d="M1035.0066,221.5477h11.9232c2.5623,0,4.6878.5626,6.3739,1.6861,1.6861,1.1253,2.5301,2.8895,2.5301,5.2955,0,1.3855-.3733,2.6211-1.1179,3.7059-.7456,1.0858-1.7459,1.8507-3.0008,2.2947,1.7256.3926,3.0523,1.2025,3.9808,2.4317.9286,1.2292,1.3928,2.7719,1.3928,4.628,0,5.256-3.5303,7.8835-10.5901,7.8835h-11.492v-27.9255ZM1038.6151,224.6855v8.8249h6.6286c.7585,0,1.4048-.0202,1.9417-.0588.5351-.0395,1.1437-.1379,1.8231-.2942.6803-.1572,1.2227-.3861,1.6282-.6868.4054-.2997.7585-.7382,1.0591-1.3138.2997-.5746.4505-1.2678.4505-2.0787,0-.81-.1305-1.4967-.3916-2.0594-.262-.5617-.5755-.9929-.9414-1.2945-.3668-.2997-.8697-.5296-1.5105-.6858-.6408-.1572-1.2154-.2556-1.7256-.2942-.5093-.0395-1.1703-.0588-1.9803-.0588h-6.9816ZM1038.6151,236.4128v9.9622h7.3742c.9148,0,1.6594-.0202,2.235-.0588.5755-.0395,1.2218-.1508,1.9417-.3337.7189-.183,1.288-.4514,1.7063-.8035.4174-.353.7704-.8633,1.0591-1.5298.2868-.6675.4312-1.471.4312-2.4124,0-.7842-.0984-1.4636-.2942-2.0391s-.5231-1.0334-.981-1.3735c-.4569-.3392-.889-.6132-1.2935-.8228-.4064-.2096-.9874-.353-1.7459-.4321-.7585-.0781-1.3469-.1232-1.7652-.137-.4183-.0129-1.0582-.0193-1.9215-.0193h-6.7462Z" style="fill:#545454;"/><path d="M1069.7179,221.5477h3.7262v17.6103c0,2.7195.5884,4.7062,1.7652,5.962,1.1759,1.2549,3.0982,1.8819,5.7653,1.8819,2.7452,0,4.6869-.6399,5.8241-1.9215,1.1372-1.2807,1.7063-3.2554,1.7063-5.9225v-17.6103h3.7262v16.6293c0,4.0792-.8504,7.08-2.5494,9.0014-1.6999,1.9224-4.6023,2.8831-8.7072,2.8831-3.9753,0-6.8446-.935-8.6089-2.804-1.7652-1.8691-2.6478-4.766-2.6478-8.6879v-17.0219Z" style="fill:#545454;"/><path d="M1128.589,221.5477l-10.7859,16.5117v11.4138h-3.648v-11.4138l-10.8641-16.5117h4.4322l8.3542,13.2958,8.2751-13.2958h4.2364Z" style="fill:#545454;"/></g></g></svg></a>
+  <nav aria-label="Main"><a href="#shop">Shop</a><a href="#about">About</a><a href="#mission">Mission</a><a href="#features">Features</a><a href="#benefits">Benefits</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<style>
+.hero{border-top:0;padding:56px 0 44px}
+.hero h1{font-size:clamp(2rem,4.6vw,2.9rem);max-width:20ch}
+.hero p{margin-top:14px;max-width:60ch;color:var(--muted);font-size:1.05rem}
+.hero .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+</style>
+<section class="hero" id="top"><div class="wrap">
+  <h1>AI-powered interior magic for your first home.</h1>
+  <p>Findecor helps young homeowners in Tashkent find home decor. Upload a photo of your room, and our AI shows items that fit your style, budget and space, from online shops and local stores.</p>
+  <div class="cta"><a class="btn" href="#shop">See popular picks</a><a class="btn ghost" href="#pricing">Sell with us</a><a class="btn ghost" href="#features">How it works</a></div>
+</div></section>
+
+<style>
+.pic{height:120px;border-radius:8px;display:grid;place-items:center;margin-bottom:12px}.pic svg{width:72px;height:72px}
+.price{font-weight:600;margin:2px 0 10px}
+.list{margin-top:18px}.list ul{margin:8px 0 10px;padding:0;list-style:none}.list li{display:flex;justify-content:space-between;padding:4px 0;border-bottom:1px dotted #cfcdc2}
+</style>
+<section id="shop"><div class="wrap">
+  <h2>Popular picks</h2>
+  <p class="muted" style="margin-bottom:16px">Illustrative products and prices. No real purchases are processed.</p>
+  <div class="grid">
+    <div class="card"><div class="pic" style="background:#f1eadb;color:#b89f77"><svg viewBox="0 0 96 96" aria-hidden="true"><rect x="14" y="40" width="68" height="28" rx="8" fill="currentColor"/><rect x="8" y="48" width="16" height="26" rx="6" fill="currentColor" opacity=".75"/><rect x="72" y="48" width="16" height="26" rx="6" fill="currentColor" opacity=".75"/><rect x="24" y="30" width="48" height="20" rx="7" fill="currentColor" opacity=".55"/></svg></div>
+      <h3>Linen sofa</h3><p class="muted">Showroom, Yunusabad</p><p class="price">UZS 6,900,000</p><button class="btn add" type="button" data-n="Linen sofa" data-p="6900000">Save to my room</button></div>
+    <div class="card"><div class="pic" style="background:#ececec;color:#2b2b2b"><svg viewBox="0 0 96 96" aria-hidden="true"><path d="M34 14h28l8 28H26z" fill="currentColor"/><rect x="46" y="42" width="4" height="36" fill="currentColor"/><rect x="34" y="78" width="28" height="6" rx="3" fill="currentColor"/></svg></div>
+      <h3>Floor lamp</h3><p class="muted">Online marketplace</p><p class="price">UZS 890,000</p><button class="btn add" type="button" data-n="Floor lamp" data-p="890000">Save to my room</button></div>
+    <div class="card"><div class="pic" style="background:#f6e3dd;color:#b5483f"><svg viewBox="0 0 96 96" aria-hidden="true"><rect x="12" y="26" width="72" height="44" rx="6" fill="currentColor"/><rect x="22" y="34" width="52" height="28" rx="3" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="6 5"/></svg></div>
+      <h3>Adras pattern rug</h3><p class="muted">Craft studio, Mirabad</p><p class="price">UZS 1,250,000</p><button class="btn add" type="button" data-n="Adras pattern rug" data-p="1250000">Save to my room</button></div>
+  </div>
+  <div class="list">
+    <h3>Your saved room</h3>
+    <ul id="saved"></ul>
+    <p id="total" class="muted">Empty</p>
+    <button class="btn ghost" type="button" id="clear" style="margin-top:10px">Clear list</button>
+  </div>
+</div></section>
+
+<section id="about"><div class="wrap">
+  <h2>About us</h2>
+  <p class="muted">Furnishing a first home means scrolling through endless listings and walking around bazaars and showrooms, without knowing what will fit. Findecor brings online shops and local stores into one place and shows only what suits your room. Shoppers use Findecor for free. We earn a commission from partner stores when an item is sold.</p>
+</div></section>
+
+<section id="mission"><div class="wrap">
+  <h2>Mission and vision</h2>
+  <div class="two">
+    <div class="card"><h3>Mission</h3><p class="muted">To make furnishing a home simple, affordable and personal for every young homeowner in Uzbekistan.</p></div>
+    <div class="card"><h3>Vision</h3><p class="muted">To become Central Asia’s leading home decor platform, where every local store is one photo away from its next customer.</p></div>
+  </div>
+</div></section>
+
+<section id="features"><div class="wrap">
+  <h2>Features</h2>
+  <div class="grid">
+    <div class="card"><h3>AI room analysis</h3><p class="muted">One photo is enough to read your style and colours.</p></div>
+    <div class="card"><h3>Budget filter</h3><p class="muted">See only items that fit the amount you want to spend.</p></div>
+    <div class="card"><h3>Size check</h3><p class="muted">Products are matched to the free space in your room.</p></div>
+    <div class="card"><h3>Online and offline</h3><p class="muted">Marketplaces and local showrooms in one list.</p></div>
+    <div class="card"><h3>Reserve and collect</h3><p class="muted">Hold an item and pick it up in a store nearby.</p></div>
+    <div class="card"><h3>Saved rooms</h3><p class="muted">Keep your sets and share them with your family.</p></div>
+  </div>
+</div></section>
+
+<section id="benefits"><div class="wrap">
+  <h2>Benefits</h2>
+  <div class="grid">
+    <div class="card"><h3>For shoppers</h3><ul><li>Save hours of searching</li><li>Items that fit your room</li><li>Free to use</li></ul></div>
+    <div class="card"><h3>For stores</h3><ul><li>New young customers</li><li>Online shop window without a website</li><li>No upfront cost</li></ul></div>
+    <div class="card"><h3>For the city</h3><ul><li>Supports small local businesses</li><li>Fewer returns and less waste</li></ul></div>
+  </div>
+</div></section>
+
+<style>.amount{font-size:1.4rem;font-weight:600;margin:4px 0}.card.dark{background:var(--ink);border-color:var(--ink);color:#fff}.card.dark ul{color:#d0d0d0}</style>
+<section id="pricing"><div class="wrap">
+  <h2>Pricing</h2>
+  <div class="grid">
+    <div class="card"><h3>Shoppers</h3><div class="amount">Free</div><ul><li>Unlimited room analyses</li><li>Saved rooms</li></ul></div>
+    <div class="card dark"><h3>Store: Standard</h3><div class="amount">10% per sale</div><ul><li>Free to join</li><li>First 60 days without commission</li><li>Monthly sales report</li></ul></div>
+    <div class="card"><h3>Store: Volume</h3><div class="amount">7% per sale</div><ul><li>Over UZS 50 million in sales a month</li><li>Demand data by style</li></ul></div>
+  </div>
+  <p class="muted" style="margin-top:12px">Delivery is paid by the buyer and calculated at checkout.</p>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <h2>Contact us</h2>
+  <p>Email: hello@findecor.uz<br>Phone: +998 71 000 00 00<br>Office: Tashkent, Uzbekistan<br>Hours: Mon–Sat, 9:00–18:00</p>
+</div></section>
+
+<footer style="border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:.9rem"><div class="wrap">© 2026 Findecor. Fictional business created for a university assignment.</div></footer>
+
+<script>
+(function(){
+  var saved=[],fmt=function(n){return "UZS "+n.toLocaleString("en-US");};
+  function render(){
+    var ul=document.getElementById("saved");ul.textContent="";var t=0;
+    saved.forEach(function(s){var li=document.createElement("li"),a=document.createElement("span"),b=document.createElement("span");a.textContent=s.n;b.textContent=fmt(s.p);li.appendChild(a);li.appendChild(b);ul.appendChild(li);t+=s.p;});
+    document.getElementById("total").textContent=saved.length?"Total: "+fmt(t):"Empty";
+  }
+  document.querySelectorAll(".add").forEach(function(b){b.addEventListener("click",function(){saved.push({n:b.dataset.n,p:+b.dataset.p});render();});});
+  document.getElementById("clear").addEventListener("click",function(){saved=[];render();});
+  render();
+})();
+</script>
+</body>
+</html>
